@@ -16,6 +16,3 @@ class Solution(object):
         result = "".join(stack)
         result = result.lstrip("0")
         return result or "0"
-
-
-        
