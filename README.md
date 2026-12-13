@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
+| [0649-dota2-senate](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0844-backspace-string-compare](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 ## Stack
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
+| [0649-dota2-senate](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 ## Simulation
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0649-dota2-senate](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
