@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
+| [0622-design-circular-queue](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0930-binary-subarrays-with-sum](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
@@ -100,7 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/maheshwarimadhav06-boop/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
